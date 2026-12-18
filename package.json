@@ -1,0 +1,44 @@
+{
+  "name": "aurum-gateway",
+  "version": "1.2.0",
+  "description": "Your own AI router: one local OpenAI- and Anthropic-compatible endpoint for every model on the market, routed through OpenRouter with your own key.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "aurum": "aurum.mjs"
+  },
+  "scripts": {
+    "start": "node aurum.mjs start",
+    "test": "node --test test/gateway.test.mjs"
+  },
+  "files": [
+    "aurum.mjs",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://aurumnet.xyz/hub/gateway",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aurumnet-xyz/aurum-gateway.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aurumnet-xyz/aurum-gateway/issues"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "gateway",
+    "openrouter",
+    "openai",
+    "anthropic",
+    "claude",
+    "router",
+    "robinhood-chain",
+    "usdg"
+  ],
+  "author": "Aurum"
+}

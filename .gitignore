@@ -1,0 +1,8 @@
+node_modules/
+.aurum/
+.aurum-dev/
+*.log
+.DS_Store
+
+# old pre-rebrand screenshots, kept local only
+docs/images/*.png

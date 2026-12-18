@@ -1,0 +1,10 @@
+# Add to ~/.codex/config.toml, then: export AURUM_API_KEY=au-...
+# Or skip this file and run:  aurum codex -m openai/gpt-6.2-sol
+model = "openai/gpt-6.2-sol"
+model_provider = "aurum"
+
+[model_providers.aurum]
+name = "Aurum"
+base_url = "http://127.0.0.1:8377/v1"
+env_key = "AURUM_API_KEY"
+wire_api = "responses"
