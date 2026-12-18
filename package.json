@@ -1,6 +1,6 @@
 {
   "name": "aurum-gateway",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Your own AI router: one local OpenAI- and Anthropic-compatible endpoint for every model on the market, routed through OpenRouter with your own key.",
   "license": "MIT",
   "type": "module",
