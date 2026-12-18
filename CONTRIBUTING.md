@@ -11,8 +11,8 @@ Thanks for helping. Bug reports, fixes and small focused features are all welcom
 ## Run it from the source
 
 ```bash
-npm pack aurum-gateway && tar -xzf aurum-gateway-*.tgz
-cd package
+git clone https://github.com/aurumnet-xyz/aurum-gateway.git
+cd aurum-gateway
 node aurum.mjs help
 ```
 

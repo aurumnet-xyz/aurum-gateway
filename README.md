@@ -1,5 +1,6 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/aurum-gateway"><img src="https://img.shields.io/npm/v/aurum-gateway?color=b8912f" alt="npm version"></a>
+  <a href="https://github.com/aurumnet-xyz/aurum-gateway/actions/workflows/ci.yml"><img src="https://github.com/aurumnet-xyz/aurum-gateway/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b8912f" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/node-%E2%89%A518-b8912f" alt="Node.js 18 or newer">
   <img src="https://img.shields.io/badge/dependencies-0-b8912f" alt="No dependencies">
@@ -8,6 +9,8 @@
 # Aurum Gateway
 
 Your own AI router. One endpoint on your computer, OpenAI- and Anthropic-compatible, for every model on the market.
+
+[Website](https://aurumnet.xyz/hub/gateway) · [npm](https://www.npmjs.com/package/aurum-gateway) · [Changelog](CHANGELOG.md) · [Aurum on X](https://x.com/aurumnetxyz)
 
 Requests go to [OpenRouter](https://openrouter.ai) with **your own OpenRouter key**, routed by the rule you pick. Each agent or tool gets its own local key with its own daily budget, and every request is logged on your machine. It is one file with no dependencies.
 
@@ -51,7 +54,6 @@ aurum login            # paste your OpenRouter key (checked, then saved privatel
 aurum keys add my-agent --budget 2 --route price
 aurum start            # http://127.0.0.1:8377, Ctrl+C to stop
 ```
-
 
 Then point any client at it:
 
@@ -126,7 +128,6 @@ aurum models --sort new --limit 10
 aurum models --sort context --all # include :free, :tee and :batch variants
 ```
 
-
 Prices are OpenRouter's list prices per million tokens, read live each time.
 
 ## Usage and logs
@@ -149,7 +150,6 @@ The gateway can read Robinhood Chain directly from its public RPC:
 aurum chain            # latest block, block time, gas and transaction rate
 aurum usdg 0x...       # USDG balance of an address, and the total supply
 ```
-
 
 ## Endpoints
 
@@ -226,15 +226,16 @@ Found a vulnerability? Please report it privately: [SECURITY.md](SECURITY.md).
 
 ## Development
 
-The whole gateway is one file, `aurum.mjs`, with no dependencies. To read or change it, unpack the package:
+The whole gateway is one file, [`aurum.mjs`](aurum.mjs), with no dependencies.
 
 ```bash
-npm pack aurum-gateway
-tar -xzf aurum-gateway-*.tgz
-node package/aurum.mjs help
+git clone https://github.com/aurumnet-xyz/aurum-gateway.git
+cd aurum-gateway
+node aurum.mjs help    # run it straight from the folder
+npm test               # the test suite, no network needed
 ```
 
-Changes are listed in [CHANGELOG.md](https://www.npmjs.com/package/aurum-gateway?activeTab=code). More about Aurum at [aurumnet.xyz](https://aurumnet.xyz).
+Tests run on Node 18, 22 and 24 on Linux and Windows for every push. Before opening a pull request, read [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md). More about Aurum at [aurumnet.xyz](https://aurumnet.xyz).
 
 ## License
 
