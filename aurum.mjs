@@ -22,7 +22,7 @@ import { homedir } from 'node:os';
 import { join, basename } from 'node:path';
 import { createInterface } from 'node:readline';
 
-const VERSION = '1.2.1';
+const VERSION = '1.2.2';
 // how to call this program in messages: `aurum` after npm install -g, else `node aurum.mjs`
 const ME = /\.m?js$/.test(basename(process.argv[1] || '')) ? 'node aurum.mjs' : 'aurum';
 const HOME = process.env.AURUM_HOME || join(homedir(), '.aurum');

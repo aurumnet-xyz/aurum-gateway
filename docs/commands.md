@@ -1,6 +1,6 @@
 ﻿# Commands
 
-Every command of `aurum`, version 1.2.1. Run `aurum help` to see the same list in your terminal.
+Every command of `aurum`, version 1.2.2. Run `aurum help` to see the same list in your terminal.
 
 If you did not install with npm, write `node aurum.mjs` wherever this page says `aurum`.
 

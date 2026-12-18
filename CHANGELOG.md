@@ -2,6 +2,12 @@
 
 All notable changes to Aurum Gateway. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.2.2] - 2026-12-18
+
+### Changed
+- README: CI badge, links to the website, npm, changelog and X, and a Development section that starts from the GitHub source
+- CONTRIBUTING: clone the repository instead of unpacking the npm package
+
 ## [1.2.1] - 2026-12-18
 
 ### Changed
@@ -38,6 +44,7 @@ First release on GitHub.
 - `chain` and `usdg` read Robinhood Chain live
 - `--json` on `status`, `keys` and `usage`
 
+[1.2.2]: https://www.npmjs.com/package/aurum-gateway/v/1.2.2
 [1.2.1]: https://www.npmjs.com/package/aurum-gateway/v/1.2.1
 [1.2.0]: https://www.npmjs.com/package/aurum-gateway/v/1.2.0
 [1.1.0]: https://github.com/usesporelink/gateway/releases/tag/v1.1.0
